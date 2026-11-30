@@ -33,7 +33,7 @@
     "unzipper": "^0.12.5"
   },
   "devDependencies": {
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
     "electron": "44.9.0",
     "electron-builder": "26.15.3",
